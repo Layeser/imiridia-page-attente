@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ImiridIA | Le site ouvre bientôt</title>
+<meta name="description" content="ImiridIA, projet d'entreprise en intelligence artificielle et en données. Le site ouvre bientôt ; les cours vidéo sont sur YouTube.">
+<link rel="canonical" href="https://imiridia.com/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="color-scheme" content="light dark">
+<style>
+  :root {
+    --bg: #fafcfe;
+    --fg: #111a33;
+    --muted: #3d455e;
+    --accent: #0e6376;
+    --action: #1a4bc2;
+    --border: #dde2eb;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #050e29;
+      --fg: #e9ecf3;
+      --muted: #a9b1c4;
+      --accent: #28c5ef;
+      --action: #28c5ef;
+      --border: #1c2b4e;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--bg); color: var(--fg); }
+  body {
+    margin: 0;
+    font: 400 1.0625rem/1.6 "Inter Tight", "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  main, footer { max-width: 44rem; margin-inline: auto; padding-inline: 1.5rem; }
+  header { padding-block: 3rem 4rem; }
+  .logo { display: block; width: 10rem; height: auto; color: var(--fg); }
+  .logo .a { fill: var(--accent); }
+  .eyebrow {
+    font: 500 0.8125rem/1.4 "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    letter-spacing: 0.04em; text-transform: uppercase; color: var(--accent); margin: 0 0 1rem;
+  }
+  h1 { font-size: clamp(2rem, 5vw, 2.75rem); line-height: 1.1; letter-spacing: -0.02em; font-weight: 600; margin: 0 0 1.25rem; }
+  h2 { font-size: 1.125rem; font-weight: 600; margin: 0 0 0.75rem; }
+  p { margin: 0 0 1rem; }
+  .lead { font-size: 1.1875rem; color: var(--muted); max-width: 36rem; }
+  section { border-block-start: 1px solid var(--border); padding-block: 2rem; }
+  ul.links { list-style: none; margin: 0; padding: 0; }
+  ul.links li { border-block-end: 1px solid var(--border); }
+  ul.links a {
+    display: flex; justify-content: space-between; gap: 1rem; padding-block: 0.875rem;
+    color: var(--fg); text-decoration: none; font-weight: 500;
+  }
+  ul.links a span { color: var(--muted); font-weight: 400; }
+  ul.links a:hover span, ul.links a:focus-visible span { color: var(--action); }
+  a { color: var(--action); text-underline-offset: 0.2em; }
+  a:focus-visible { outline: 2px solid var(--action); outline-offset: 3px; border-radius: 2px; }
+  .small { font-size: 0.9375rem; color: var(--muted); }
+  dl { margin: 0; display: grid; grid-template-columns: minmax(8rem, max-content) 1fr; gap: 0.5rem 1.5rem; font-size: 0.9375rem; }
+  dt { color: var(--muted); }
+  dd { margin: 0; }
+  @media (max-width: 34rem) { dl { grid-template-columns: 1fr; gap: 0.125rem; } dd { margin-block-end: 0.75rem; } }
+  footer { padding-block: 0 3rem; }
+  footer p { border-block-start: 1px solid var(--border); padding-block-start: 2rem; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <svg class="logo" viewBox="0 0 151 32" role="img" aria-label="ImiridIA"><path fill="currentColor" d="M0 32L0 18L8 10L13 15L28 0L36 0L36 2L13 25L8 20L8 32Z"/><path class="a" d="M0 8L8 0L8 7L0 15ZM28 13L36 5L36 24L28 32Z"/><g transform="translate(47 5)"><path fill="currentColor" d="M0 0L4 0L4 22L0 22ZM7.5 7L11.5 7L11.5 22L7.5 22ZM7.5 14A7 7 0 0 1 21.5 14L17.5 14A3 3 0 0 0 11.5 14ZM17.5 14L21.5 14L21.5 22L17.5 22ZM17.5 14A7 7 0 0 1 31.5 14L27.5 14A3 3 0 0 0 21.5 14ZM27.5 14L31.5 14L31.5 22L27.5 22ZM35 7L39 7L39 22L35 22ZM35 0L39 0L39 4L35 4ZM42.5 7L46.5 7L46.5 22L42.5 22ZM42.5 14A7 7 0 0 1 49.5 7L49.5 11A3 3 0 0 0 46.5 14ZM49.5 7L51 7L51 11L49.5 11ZM53.5 7L57.5 7L57.5 22L53.5 22ZM53.5 0L57.5 0L57.5 4L53.5 4ZM60 14.5a7.5 7.5 0 1 1 15 0a7.5 7.5 0 1 1 -15 0ZM64 14.5a3.5 3.5 0 1 0 7 0a3.5 3.5 0 1 0 -7 0ZM71 0L75 0L75 22L71 22Z"/><path class="a" d="M78.5 0L82.5 0L82.5 22L78.5 22ZM84 22L91.5 0L96.5 0L104 22L99 22L97.295 17L90.705 17L89 22ZM96.102 13.5L94 7.333L91.898 13.5Z"/></g></svg>
+  </header>
+
+  <p class="eyebrow">Site en préparation</p>
+  <h1>Le site d'ImiridIA ouvre bientôt</h1>
+  <p class="lead">ImiridIA est un projet d'entreprise en intelligence artificielle et en données, porté par Sekou Kaba. En attendant l'ouverture du site, les cours vidéo sont publiés sur YouTube.</p>
+
+  <section aria-labelledby="suivre">
+    <h2 id="suivre">Suivre ImiridIA</h2>
+    <ul class="links">
+      <li><a href="https://www.youtube.com/@imiridia">Chaîne YouTube <span>youtube.com/@imiridia</span></a></li>
+      <li><a href="mailto:contact@imiridia.com">Écrire <span>contact@imiridia.com</span></a></li>
+    </ul>
+    <p class="small" style="margin-block-start:1rem">Premier cours en cours de publication : la régression linéaire, en quatorze chapitres.</p>
+  </section>
+
+  <section aria-labelledby="en" lang="en">
+    <h2 id="en">In English</h2>
+    <p>ImiridIA is a company project in artificial intelligence and data, led by Sekou Kaba. The website opens soon. Meanwhile, video courses are published on <a href="https://www.youtube.com/@imiridia">YouTube</a>. Contact: <a href="mailto:contact@imiridia.com">contact@imiridia.com</a>.</p>
+  </section>
+
+  <section id="mentions-legales" aria-labelledby="ml">
+    <h2 id="ml">Mentions légales</h2>
+    <dl>
+      <dt>Éditeur</dt>
+      <dd>Sekou Kaba, à titre personnel, l'entreprise ImiridIA n'étant pas encore immatriculée<br>34 rue Mackellerie, 59200 Tourcoing, France<br><a href="mailto:contact@imiridia.com">contact@imiridia.com</a></dd>
+      <dt>Directeur de la publication</dt>
+      <dd>Sekou Kaba</dd>
+      <dt>Hébergeur</dt>
+      <dd>GitHub, Inc. (GitHub Pages)<br>88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis<br><a href="https://github.com">github.com</a></dd>
+      <dt>Données personnelles</dt>
+      <dd>Cette page ne dépose aucun cookie, ne mesure pas l'audience et ne contient aucun formulaire. L'hébergeur enregistre des journaux techniques, dont l'adresse IP, pour assurer la sécurité du service.</dd>
+    </dl>
+  </section>
+</main>
+<footer>
+  <p class="small">© 2026 Sekou Kaba</p>
+</footer>
+</body>
+</html>
